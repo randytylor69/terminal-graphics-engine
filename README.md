@@ -4,6 +4,16 @@ To render a mysterious rotating cube, or a super bouncy orb, this graphics engin
 
 &nbsp;
 
+## Showcase
+
+- [Snake](https://github.com/randytylor69/terminal-snake) 
+- [Rotating Cubes](https://github.com/randytylor69/rotating-ASCII-Cube)
+- [Soli](https://github.com/randytylor69/soli)
+- [FLoating Orbs](https://github.com/randytylor69/floating-orbs)
+- [TUI Todo App](https://github.com/randytylor69/todo-as-TUI)
+
+&nbsp;
+
 ## Build
 
 1. Only 2 files are required:
