@@ -2,6 +2,10 @@
 
 To render a mysterious rotating cube, or a super bouncy orb, this graphics engine does it all by spitting ASCII characters all over the terminal. Illusions of 3D graphics is achieved by rigorous usage of linear algebra and basic trigonometry; lengthy arithmetic operations regarding such are functionalized in `Termigine.h`. 
 
+| ![Triangle](./screenshots/newscreenshot_045.jpg) | ![Cube](./screenshots/newscreenshot_052.jpg)
+|---|---|
+| A tilted triangle | A rotating cube (the image, of course, failed to capture its movement) |
+
 &nbsp;
 
 ## Showcase
@@ -56,10 +60,6 @@ Where the `std=c++23` flag is required to access `std::print`.
 
 &nbsp;
 
-## ScreenShots
 
-| ![Triangle](./screenshots/newscreenshot_045.jpg) | ![Cube](./screenshots/newscreenshot_052.jpg)
-|---|---|
-| A tilted triangle | A rotating cube (the image, of course, failed to capture its movement) |
 
 
